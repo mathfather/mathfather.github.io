@@ -33,13 +33,13 @@ time,.year,.sub,.level{font:400 13px/1.55 var(--mono);color:var(--soft)}
 .sub b{font-weight:500;color:var(--ink)}
 
 nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
-nav div{max-width:784px;margin:auto;padding-inline:24px;display:flex;justify-content:flex-end;gap:0 28px}
+nav div{max-width:824px;margin:auto;padding-inline:24px;display:flex;justify-content:flex-end;gap:0 28px}
 nav a{color:var(--ink);padding:13px 0}
 
-main{max-width:784px;margin:auto;padding:48px 24px 80px}
-h1{margin-top:10px;font-size:18.5px;line-height:1.2;font-weight:650;letter-spacing:-.018em;white-space:nowrap}
+main{max-width:824px;margin:auto;padding:48px 24px 80px}
+h1{margin-top:10px;font-size:18px;line-height:1.2;font-weight:650;letter-spacing:-.018em;white-space:nowrap}
 h1 svg{display:inline-block;height:.9em;width:1.8em;margin-left:.3em;vertical-align:-.11em;fill:var(--soft)}
-header{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:28px;align-items:start}
+header{display:grid;grid-template-columns:134px minmax(0,1fr);column-gap:28px;align-items:start}
 .photo{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:2px solid var(--accent);padding:3px}
 .school{color:var(--school);font-weight:500}
 .intro{display:grid;gap:12px;max-width:50em;margin-top:-4px}
@@ -47,7 +47,7 @@ header{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:28px;al
 .links a{display:block;padding:3px 0}
 .links svg{display:block;width:20px;height:20px;fill:currentColor}
 .links a:hover{color:var(--ink)}
-.email{margin-top:5px;font:400 11.5px/1.5 var(--mono);color:var(--accent)}
+.email{margin-top:5.5px;font:400 11.1px/1.5 var(--mono);color:var(--accent)}
 
 section{margin-top:38px}
 h2{font-size:20px;line-height:1.2;font-weight:650;letter-spacing:-.015em;margin-bottom:4px}
