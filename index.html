@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Tong Xiang</title>
-<meta name="claude:search" content="Personal academic homepage of Tong Xiang, a Ph.D. student at The University of Osaka working on multimodal LLMs and agents. A white page with compact tables of publications, experience, education and teaching, and a filter for first and co-first author papers.">
+<meta name="claude:search" content="Personal academic homepage of Tong Xiang, a Ph.D. student at The University of Osaka working on multimodal LLMs and agents. A white page with compact tables of publications, experience, education and teaching.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Tong Xiang is a Ph.D. student at The University of Osaka, working on multimodal LLMs and agents.">
 <meta property="og:title" content="Tong Xiang">
@@ -42,13 +42,9 @@
   <div class="head">
     <h2>Publications</h2>
     <a href="https://scholar.google.com/citations?user=Qpk3D7kAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-    <div class="filter" role="group" aria-label="Filter publications">
-      <button id="show-all" aria-pressed="true">All</button><button id="show-first" aria-pressed="false">First or co-first author</button>
-    </div>
   </div>
-  <!-- data-first marks first and co-first author papers for the filter -->
   <ol class="pubs">
-    <li data-first>
+    <li>
       <p class="venue">ECCV <span class="year">2026</span></p>
       <div>
         <h3><a href="https://arxiv.org/abs/2609.27682" target="_blank" rel="noopener">Gender Bias in Vision-Language In-Context Learning</a></h3>
@@ -72,7 +68,7 @@
       </div>
       <p class="more"><a href="https://arxiv.org/abs/2310.15556" target="_blank" rel="noopener">Paper</a></p>
     </li>
-    <li data-first>
+    <li>
       <p class="venue">NeurIPS <span class="year">2023</span></p>
       <div>
         <h3><a href="https://arxiv.org/abs/2307.01458" target="_blank" rel="noopener">CARE-MI: Chinese Benchmark for Misinformation Evaluation in Maternity and Infant Care</a></h3>
@@ -80,7 +76,7 @@
       </div>
       <p class="more"><a href="https://arxiv.org/abs/2307.01458" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/Meetyou-AI-Lab/CARE-MI" target="_blank" rel="noopener">Code</a></p>
     </li>
-    <li data-first>
+    <li>
       <p class="venue">ICDE <span class="year">2022</span></p>
       <div>
         <h3><a href="https://arxiv.org/abs/2110.06354" target="_blank" rel="noopener">Tell Me How to Survey: Literature Review Made Simple with Automatic Reading Path Generation</a></h3>
@@ -96,7 +92,7 @@
       </div>
       <p class="more"><a href="https://arxiv.org/abs/2108.13556" target="_blank" rel="noopener">Paper</a></p>
     </li>
-    <li data-first>
+    <li>
       <p class="venue">WASSA@EACL <span class="year">2021</span></p>
       <div>
         <h3><a href="https://aclanthology.org/2021.wassa-1.1" target="_blank" rel="noopener">ToxCCIn: Toxic Content Classification with Interpretability</a></h3>
@@ -104,7 +100,7 @@
       </div>
       <p class="more"><a href="https://aclanthology.org/2021.wassa-1.1" target="_blank" rel="noopener">Paper</a></p>
     </li>
-    <li data-first>
+    <li>
       <p class="venue">SemEval@COLING <span class="year">2020</span></p>
       <div>
         <h3><a href="https://aclanthology.org/2020.semeval-1.203" target="_blank" rel="noopener">GUIR at SemEval-2020 Task 12: Domain-Tuned Contextualized Models for Offensive Language Detection</a></h3>
@@ -216,16 +212,6 @@
     email.href = 'mailto:' + ['tongxiang39', 'gmail.com'].join('@');
     setTimeout(() => email.href = '#');
   };
-}
-{
-  const all = document.getElementById('show-all'), first = document.getElementById('show-first');
-  const show = onlyFirst => {
-    all.setAttribute('aria-pressed', !onlyFirst);
-    first.setAttribute('aria-pressed', onlyFirst);
-    document.querySelectorAll('.pubs > li').forEach(li => li.hidden = onlyFirst && !('first' in li.dataset));
-  };
-  all.onclick = () => show(false);
-  first.onclick = () => show(true);
 }
 </script>
 </body>
