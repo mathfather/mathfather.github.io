@@ -8,7 +8,8 @@
   --soft:#545c68;
   --line:#d3d8e0;
   --accent:#1d4080;
-  --school:#96480f;
+  --arxiv:#b31b1b;
+  --school:#b0246f;
   --bg:#fff;
   --tint:#f2f5fa;
   --sans:Inter,"Helvetica Neue",Arial,sans-serif;
@@ -16,7 +17,7 @@
 }
 
 /* Inter: names, headings, paper titles, venues and the opening text.
-   Nordwand Mono: years, dates, authors, supporting text, menu, contact and Paper/Code links.
+   Nordwand Mono: years, dates, authors, supporting text, menu, contact and arXiv/Code links.
    A link inside a sentence or title uses the font of the text around it. */
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
@@ -24,7 +25,7 @@ body,h1,h2,h3,p,ul,ol{margin:0;padding:0}
 ul,ol{list-style:none}
 body{background:var(--bg);color:var(--ink);font:14.5px/1.6 var(--sans);overflow-x:clip}
 a{color:var(--accent);text-decoration:none}
-nav a,.links a,.head a,.more a{font:400 13px/1.55 var(--mono)}
+nav a,.head a,.more a{font:400 13px/1.55 var(--mono)}
 a:hover{text-decoration:underline;text-underline-offset:.2em}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 time,.year,.sub,.level{font:400 13px/1.55 var(--mono);color:var(--soft)}
@@ -42,24 +43,30 @@ header{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:28px;al
 .photo{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:2px solid var(--accent);padding:3px}
 .school{color:var(--school);font-weight:500}
 .intro{display:grid;gap:12px;max-width:50em;margin-top:-4px}
-.links{display:flex;gap:0 20px;margin-top:2px}
-.links a{padding:6px 0}
+.links{display:flex;gap:12px;margin-top:8px}
+.links a{display:block;padding:3px 0}
+.links svg{display:block;width:20px;height:20px;fill:currentColor}
+.links a:hover{color:var(--ink)}
+.email{margin-top:5px;font:400 11.5px/1.5 var(--mono);color:var(--accent)}
 
 section{margin-top:38px}
-h2{font-size:20px;line-height:1.2;font-weight:650;letter-spacing:-.015em;margin-bottom:12px}
+h2{font-size:20px;line-height:1.2;font-weight:650;letter-spacing:-.015em;margin-bottom:4px}
 h3{font-size:14.5px;line-height:1.45;font-weight:600;letter-spacing:-.006em}
-.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin-bottom:12px}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin-bottom:4px}
 .head h2{margin:0}
+.head a{margin-left:auto}
 
-.pubs,.rows{border-top:2px solid var(--ink)}
 .pubs>li,.rows>li{display:grid;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.pubs>li{grid-template-columns:118px minmax(0,1fr) 92px}
+.pubs>li{grid-template-columns:118px minmax(0,1fr)}
 .pubs>li:hover{background:var(--tint)}
 .pubs h3 a{color:var(--ink)}
 .venue{font-size:13px;font-weight:600;color:var(--accent)}
 .year{display:block}
-.more{display:flex;justify-content:flex-end;gap:16px}
-.more a{padding:4px 0;text-decoration:underline;text-underline-offset:.2em}
+.more{display:flex;gap:6px;margin-top:5px}
+.more a{font-size:11.5px;line-height:1.4;padding:2px 7px;border:1px solid var(--accent);border-radius:6px}
+.more .arxiv{color:var(--arxiv);border-color:var(--arxiv)}
+.more a:hover{background:var(--accent);color:var(--bg);text-decoration:none}
+.more .arxiv:hover{background:var(--arxiv)}
 .note{margin-top:10px}
 .rows>li{grid-template-columns:118px minmax(0,1fr)}
 .rows h3:has(.level){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}
@@ -70,7 +77,9 @@ h3{font-size:14.5px;line-height:1.45;font-weight:600;letter-spacing:-.006em}
   .pubs>li{grid-template-columns:minmax(0,1fr);gap:2px}
   .year{display:inline;margin-left:8px}
   time br{display:none}
-  .more{justify-content:flex-start}
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .more{margin:0}
+  .more a{padding:4px 9px}
   .rows>li{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:480px){
@@ -78,6 +87,8 @@ h3{font-size:14.5px;line-height:1.45;font-weight:600;letter-spacing:-.006em}
   nav a{font-size:12.5px}
   header{display:block}
   .photo{width:140px}
+  .email{font-size:13px}
+  .email br{display:none}
   .intro{margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
