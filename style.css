@@ -1,0 +1,88 @@
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nordwand Mono";src:url(fonts/nordwand-mono-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nordwand Mono";src:url(fonts/nordwand-mono-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+
+:root{
+  color-scheme:light;
+  --ink:#141820;
+  --soft:#545c68;
+  --line:#d3d8e0;
+  --accent:#1d4080;
+  --bg:#fff;
+  --tint:#f2f5fa;
+  --edge:#8b93a0;
+  --sans:Inter,"Helvetica Neue",Arial,sans-serif;
+  --mono:"Nordwand Mono",Menlo,Consolas,monospace;
+}
+
+/* Inter: names, headings, paper titles, venues, buttons and the opening text.
+   Nordwand Mono: years, dates, authors, supporting text, menu, contact and Paper/Code links.
+   A link inside a sentence or title uses the font of the text around it. */
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+body{background:var(--bg);color:var(--ink);font:14.5px/1.6 var(--sans);overflow-x:clip}
+a{color:var(--accent);text-decoration:none}
+nav a,.links a,.head a,.more a{font:400 13px/1.55 var(--mono)}
+a:hover{text-decoration:underline;text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+time,.year,.sub,.level{font:400 13px/1.55 var(--mono);color:var(--soft)}
+.sub{margin-top:3px}
+.sub b{font-weight:500;color:var(--ink)}
+
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{max-width:784px;margin:auto;padding-inline:24px;display:flex;justify-content:flex-end;gap:0 28px}
+nav a{color:var(--ink);padding:13px 0}
+
+main{max-width:784px;margin:auto;padding:48px 24px 80px}
+h1{margin-top:10px;font-size:18.5px;line-height:1.2;font-weight:650;letter-spacing:-.018em;white-space:nowrap}
+h1 svg{display:inline-block;height:.9em;width:1.8em;margin-left:.3em;vertical-align:-.11em;fill:var(--soft)}
+header{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:28px;align-items:start}
+.photo{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
+.intro{display:grid;gap:12px;max-width:50em;margin-top:-4px}
+.links{display:flex;gap:0 20px;margin-top:2px}
+.links a{padding:6px 0}
+
+section{margin-top:38px}
+h2{font-size:20px;line-height:1.2;font-weight:650;letter-spacing:-.015em;margin-bottom:12px}
+h3{font-size:14.5px;line-height:1.45;font-weight:600;letter-spacing:-.006em}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin-bottom:12px}
+.head h2{margin:0}
+.filter{display:flex;margin-left:auto}
+button{font:500 12.5px/1.2 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--edge);padding:9px 12px;cursor:pointer}
+button+button{border-left:0}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+
+.pubs,.rows{border-top:2px solid var(--ink)}
+.pubs>li,.rows>li{display:grid;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.pubs>li{grid-template-columns:118px minmax(0,1fr) 92px}
+.pubs>li:hover{background:var(--tint)}
+.pubs>li[hidden]{display:none}
+.pubs h3 a{color:var(--ink)}
+.venue{font-size:13px;font-weight:600;color:var(--accent)}
+.year{display:block}
+.more{display:flex;justify-content:flex-end;gap:16px}
+.more a{padding:4px 0;text-decoration:underline;text-underline-offset:.2em}
+.note{margin-top:10px}
+.rows>li{grid-template-columns:118px minmax(0,1fr)}
+.rows h3:has(.level){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}
+.level{color:var(--accent);letter-spacing:0}
+
+@media(max-width:760px){
+  main{padding:32px 20px 60px}
+  .pubs>li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .year{display:inline;margin-left:8px}
+  time br{display:none}
+  .more{justify-content:flex-start}
+  .rows>li{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){
+  nav div{justify-content:space-between;gap:0 8px;padding-inline:20px}
+  nav a{font-size:12.5px}
+  header{display:block}
+  .photo{width:140px}
+  .filter{flex-basis:100%}
+  .intro{margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

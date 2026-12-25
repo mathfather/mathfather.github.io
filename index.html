@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tong Xiang</title>
+<meta name="claude:search" content="Personal academic homepage of Tong Xiang, a Ph.D. student at The University of Osaka working on multimodal LLMs and agents. A white page with compact tables of publications, experience, education and teaching, and a filter for first and co-first author papers.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tong Xiang is a Ph.D. student at The University of Osaka, working on multimodal LLMs and agents.">
+<meta property="og:title" content="Tong Xiang">
+<meta property="og:description" content="Ph.D. student at The University of Osaka. Multimodal LLMs and agents.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div>
+  <a href="#publications">Publications</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#teaching">Teaching</a>
+</div></nav>
+
+<main>
+<header>
+  <div class="me">
+    <img class="photo" src="photo.jpg" alt="Avatar of Tong Xiang" width="400" height="400">
+    <!-- The Chinese name is drawn as outlines from HarmonyOS Sans SC -->
+    <h1>Tong Xiang<svg class="zh" viewBox="0 0 2000 1000" role="img" aria-label="项彤"><path d="M592 295Q611 225 621 171H399V97H957V171H706Q694 230 678 295H906V727H830V366H503V726H426V295ZM367 736Q300 754 204 778Q109 802 51 815L36 732L171 700V198H56V120H364V198H250V682L367 653ZM919 945Q848 887 664 748Q631 806 560 854Q489 903 366 951L320 883Q454 835 518 790Q583 746 604 694Q626 641 626 554V412H703V570Q703 633 692 678Q776 736 967 877ZM1891 110Q1830 177 1754 243Q1677 309 1610 352L1564 285Q1630 244 1704 182Q1779 119 1836 56ZM1576 563H1506V817Q1506 877 1486 904Q1467 930 1424 931Q1357 933 1304 926L1289 851Q1344 859 1388 858Q1412 857 1422 840Q1431 822 1431 776V563H1217Q1215 653 1206 714Q1197 774 1177 828Q1157 883 1118 956L1045 925Q1083 858 1102 808Q1122 759 1130 703Q1139 647 1141 563H1045V487H1142V97H1506V487H1576ZM1217 171V487H1431V171ZM1306 227Q1352 306 1396 402L1335 434Q1287 328 1246 256ZM1605 547Q1754 437 1873 307L1927 359Q1794 500 1653 610ZM1955 620Q1883 717 1800 794Q1716 872 1601 943L1553 872Q1661 810 1742 737Q1824 664 1893 571Z"/></svg></h1>
+    <p class="links">
+      <a id="email" href="#">Email</a>
+      <a href="https://www.linkedin.com/in/tong-xiang-50b198157" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+  <div class="intro">
+    <p>I am a Ph.D. student in Information Science and Technology at The University of Osaka, supervised by <a href="https://www.noagarciad.com/" target="_blank" rel="noopener">Noa Garcia</a> and <a href="https://www.n-yuta.jp/" target="_blank" rel="noopener">Yuta Nakashima</a>. My research focuses on multimodal large language models and agents, in particular their evaluation and reliability, and is funded by the <a href="https://www.ist.osaka-u.ac.jp/japanese/students/lecture/boost.php" target="_blank" rel="noopener">University of Osaka Next-Generation AI Talent Development Project</a> (JST BOOST).</p>
+    <p>I am currently a research intern in the Responsible AI Team at <a href="https://www.sbintuitions.co.jp/" target="_blank" rel="noopener">SB Intuitions</a>, and was previously a research scientist at <a href="https://www.meetyouintl.com/" target="_blank" rel="noopener">Meetyou AI Lab</a>. I hold an M.S. in Computer Science from Georgetown University, where I worked with <a href="http://people.cs.georgetown.edu/~nazli/" target="_blank" rel="noopener">Nazli Goharian</a> and collaborated closely with <a href="https://macavaney.us/" target="_blank" rel="noopener">Sean MacAvaney</a> and <a href="https://www.eugene.zone/" target="_blank" rel="noopener">Eugene Yang</a>, and a B.Eng. in Computer Science from Wuhan University.</p>
+  </div>
+</header>
+
+<section id="publications">
+  <div class="head">
+    <h2>Publications</h2>
+    <a href="https://scholar.google.com/citations?user=Qpk3D7kAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+    <div class="filter" role="group" aria-label="Filter publications">
+      <button id="show-all" aria-pressed="true">All</button><button id="show-first" aria-pressed="false">First or co-first author</button>
+    </div>
+  </div>
+  <!-- data-first marks first and co-first author papers for the filter -->
+  <ol class="pubs">
+    <li data-first>
+      <p class="venue">ECCV <span class="year">2026</span></p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2609.27682" target="_blank" rel="noopener">Gender Bias in Vision-Language In-Context Learning</a></h3>
+        <p class="sub"><b>Tong Xiang</b>, Yuta Nakashima, Noa Garcia</p>
+      </div>
+      <p class="more"><a href="https://arxiv.org/abs/2609.27682" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/mathfather/Gender-Bias-in-VL-ICL" target="_blank" rel="noopener">Code</a></p>
+    </li>
+    <li>
+      <p class="venue">LREC-COLING <span class="year">2024</span></p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2403.17752" target="_blank" rel="noopener">Can Multiple-Choice Questions Really Be Useful in Detecting the Abilities of LLMs?</a></h3>
+        <p class="sub">Wangyue Li, Liangzhi Li, <b>Tong Xiang</b>, Xiao Liu, Wei Deng, Noa Garcia</p>
+      </div>
+      <p class="more"><a href="https://arxiv.org/abs/2403.17752" target="_blank" rel="noopener">Paper</a></p>
+    </li>
+    <li>
+      <p class="venue">EMNLP Findings <span class="year">2023</span></p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2310.15556" target="_blank" rel="noopener">TCRA-LLM: Token Compression Retrieval Augmented Large Language Model for Inference Cost Reduction</a></h3>
+        <p class="sub">Junyi Liu, Liangzhi Li, <b>Tong Xiang</b>, Bowen Wang, Yiming Qian</p>
+      </div>
+      <p class="more"><a href="https://arxiv.org/abs/2310.15556" target="_blank" rel="noopener">Paper</a></p>
+    </li>
+    <li data-first>
+      <p class="venue">NeurIPS <span class="year">2023</span></p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2307.01458" target="_blank" rel="noopener">CARE-MI: Chinese Benchmark for Misinformation Evaluation in Maternity and Infant Care</a></h3>
+        <p class="sub"><b>Tong Xiang</b>, Liangzhi Li, Wangyue Li, Mingbai Bai, Lu Wei, Bowen Wang, Noa Garcia</p>
+      </div>
+      <p class="more"><a href="https://arxiv.org/abs/2307.01458" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/Meetyou-AI-Lab/CARE-MI" target="_blank" rel="noopener">Code</a></p>
+    </li>
+    <li data-first>
+      <p class="venue">ICDE <span class="year">2022</span></p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2110.06354" target="_blank" rel="noopener">Tell Me How to Survey: Literature Review Made Simple with Automatic Reading Path Generation</a></h3>
+        <p class="sub">Jiayuan Ding*, <b>Tong Xiang*</b>, Zijing Ou*, Wangyang Zuo, Ruihui Zhao, Chenhua Lin, Yefeng Zheng, Bang Liu</p>
+      </div>
+      <p class="more"><a href="https://arxiv.org/abs/2110.06354" target="_blank" rel="noopener">Paper</a></p>
+    </li>
+    <li>
+      <p class="venue">ICWSM <span class="year">2022</span></p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2108.13556" target="_blank" rel="noopener">Linguistic Characterization of Divisive Topics Online: Case Studies on Contentiousness in Abortion, Climate Change, and Gun Control</a></h3>
+        <p class="sub">Jacob Beel, <b>Tong Xiang</b>, Sandeep Soni, Diyi Yang</p>
+      </div>
+      <p class="more"><a href="https://arxiv.org/abs/2108.13556" target="_blank" rel="noopener">Paper</a></p>
+    </li>
+    <li data-first>
+      <p class="venue">WASSA@EACL <span class="year">2021</span></p>
+      <div>
+        <h3><a href="https://aclanthology.org/2021.wassa-1.1" target="_blank" rel="noopener">ToxCCIn: Toxic Content Classification with Interpretability</a></h3>
+        <p class="sub"><b>Tong Xiang</b>, Sean MacAvaney, Eugene Yang, Nazli Goharian</p>
+      </div>
+      <p class="more"><a href="https://aclanthology.org/2021.wassa-1.1" target="_blank" rel="noopener">Paper</a></p>
+    </li>
+    <li data-first>
+      <p class="venue">SemEval@COLING <span class="year">2020</span></p>
+      <div>
+        <h3><a href="https://aclanthology.org/2020.semeval-1.203" target="_blank" rel="noopener">GUIR at SemEval-2020 Task 12: Domain-Tuned Contextualized Models for Offensive Language Detection</a></h3>
+        <p class="sub">Sajad Sotudeh*, <b>Tong Xiang*</b>, Hao-Ren Yao, Sean MacAvaney, Eugene Yang, Nazli Goharian, Ophir Frieder</p>
+      </div>
+      <p class="more"><a href="https://aclanthology.org/2020.semeval-1.203" target="_blank" rel="noopener">Paper</a></p>
+    </li>
+  </ol>
+  <p class="sub note">* equal contribution</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="rows">
+    <li>
+      <time>Oct 2026 to <br>Mar 2027</time>
+      <div>
+        <h3>Research Intern, <a href="https://www.sbintuitions.co.jp/" target="_blank" rel="noopener">SB Intuitions</a></h3>
+        <p class="sub">Responsible AI Team</p>
+      </div>
+    </li>
+    <li>
+      <time>Feb 2023 to <br>Dec 2023</time>
+      <div>
+        <h3>Research Scientist, <a href="https://www.meetyouintl.com/" target="_blank" rel="noopener">Meetyou AI Lab</a></h3>
+        <p class="sub">With <a href="https://www.noagarciad.com/" target="_blank" rel="noopener">Noa Garcia</a> and <a href="https://www.liangzhili.com/" target="_blank" rel="noopener">Liangzhi Li</a></p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul class="rows">
+    <li>
+      <time>Apr 2024 to <br>Oct 2027</time>
+      <div>
+        <h3>The University of Osaka</h3>
+        <p class="sub">Ph.D. in Information Science and Technology (expected)</p>
+      </div>
+    </li>
+    <li>
+      <time>Aug 2019 to <br>May 2021</time>
+      <div>
+        <h3>Georgetown University</h3>
+        <p class="sub">M.S. in Computer Science</p>
+      </div>
+    </li>
+    <li>
+      <time>Sep 2015 to <br>Jun 2019</time>
+      <div>
+        <h3>Wuhan University</h3>
+        <p class="sub">B.Eng. in Computer Science</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <ul class="rows">
+    <li>
+      <time>Aug 2021 to <br>May 2022</time>
+      <div>
+        <h3>CS 5824: Advanced Machine Learning <span class="level">Graduate course</span></h3>
+        <p class="sub">Teaching Assistant, Virginia Tech</p>
+      </div>
+    </li>
+    <li>
+      <time>Aug 2021 to <br>May 2022</time>
+      <div>
+        <h3>CS 2104: Introduction to Problem Solving in Computer Science <span class="level">Undergraduate course</span></h3>
+        <p class="sub">Teaching Assistant, Virginia Tech</p>
+      </div>
+    </li>
+    <li>
+      <time>Feb 2021 to <br>May 2021</time>
+      <div>
+        <h3>COSC 051: Computer Science I <span class="level">Undergraduate course</span></h3>
+        <p class="sub">Head Teaching Assistant, Georgetown University</p>
+      </div>
+    </li>
+    <li>
+      <time>Jan 2020 to <br>May 2020</time>
+      <div>
+        <h3>COSC 576: Introduction to Deep Learning <span class="level">Graduate course</span></h3>
+        <p class="sub">Teaching Assistant, Georgetown University</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section id="service">
+  <h2>Service</h2>
+  <ul class="rows">
+    <li>
+      <h3>Reviewer</h3>
+      <p class="sub">ACL Rolling Review, COLM, NeurIPS, ICLR, ACCV</p>
+    </li>
+  </ul>
+</section>
+</main>
+
+<script>
+{
+  // The address is filled in only while the link is being clicked, so it is not shown on the page.
+  const email = document.getElementById('email');
+  email.onclick = () => {
+    email.href = 'mailto:' + ['tongxiang39', 'gmail.com'].join('@');
+    setTimeout(() => email.href = '#');
+  };
+}
+{
+  const all = document.getElementById('show-all'), first = document.getElementById('show-first');
+  const show = onlyFirst => {
+    all.setAttribute('aria-pressed', !onlyFirst);
+    first.setAttribute('aria-pressed', onlyFirst);
+    document.querySelectorAll('.pubs > li').forEach(li => li.hidden = onlyFirst && !('first' in li.dataset));
+  };
+  all.onclick = () => show(false);
+  first.onclick = () => show(true);
+}
+</script>
+</body>
+</html>
