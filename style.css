@@ -91,4 +91,7 @@ h3{font-size:14.5px;line-height:1.45;font-weight:600;letter-spacing:-.006em}
   .email br{display:none}
   .intro{margin-top:14px}
 }
+/* Larger windows: the whole page is scaled up, so the layout stays the same */
+@media(min-width:920px){html{scroll-padding-top:70px}body{zoom:1.1}}
+@media(min-width:1000px){html{scroll-padding-top:77px}body{zoom:1.2}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
